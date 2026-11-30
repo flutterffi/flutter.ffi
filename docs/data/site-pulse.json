@@ -1,12 +1,12 @@
 {
-  "pulse_count": 194,
-  "last_updated_utc": "2026-11-29T08:47:56Z",
-  "last_updated_local": "2026-11-29",
+  "pulse_count": 195,
+  "last_updated_utc": "2026-11-30T09:52:56Z",
+  "last_updated_local": "2026-11-30",
   "posts_total": 90,
-  "day_of_year": 333,
-  "daily_quote": "周末适合读纸书，周一适合写注释。",
+  "day_of_year": 334,
+  "daily_quote": "自然从不说教，它只展示循环与季节。",
   "spotlight": {
-    "title": "收藏｜X 热议的「资深工程师」迷思与反论",
-    "path": "/posts/收藏/x-senior-dev-career-myths"
+    "title": "收藏｜X 上的系统设计短文：高频模型与阅读法",
+    "path": "/posts/收藏/x-system-design-short-threads"
   }
 }
