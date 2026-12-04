@@ -1,12 +1,12 @@
 {
-  "pulse_count": 197,
-  "last_updated_utc": "2026-12-02T22:44:18Z",
-  "last_updated_local": "2026-12-02",
+  "pulse_count": 198,
+  "last_updated_utc": "2026-12-04T01:59:50Z",
+  "last_updated_local": "2026-12-04",
   "posts_total": 90,
-  "day_of_year": 336,
-  "daily_quote": "夜深时，键盘声像远处的雨。",
+  "day_of_year": 338,
+  "daily_quote": "记录本身，是对遗忘的温和抵抗。",
   "spotlight": {
-    "title": "做饭当作冥想：切菜声与顺序感",
-    "path": "/posts/生活/cooking-as-meditation"
+    "title": "欢迎来到博客",
+    "path": "/posts/生活/hello-world"
   }
 }
