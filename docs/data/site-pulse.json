@@ -1,12 +1,12 @@
 {
-  "pulse_count": 198,
-  "last_updated_utc": "2026-12-04T01:59:50Z",
-  "last_updated_local": "2026-12-04",
+  "pulse_count": 199,
+  "last_updated_utc": "2026-12-05T09:06:35Z",
+  "last_updated_local": "2026-12-05",
   "posts_total": 90,
-  "day_of_year": 338,
-  "daily_quote": "记录本身，是对遗忘的温和抵抗。",
+  "day_of_year": 339,
+  "daily_quote": "今日可读，明日可改，后日可忘——亦无妨。",
   "spotlight": {
-    "title": "欢迎来到博客",
-    "path": "/posts/生活/hello-world"
+    "title": "写给一年后的自己：不追求酷，追求可持续",
+    "path": "/posts/生活/letter-to-future-self"
   }
 }
