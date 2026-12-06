@@ -1,12 +1,12 @@
 {
-  "pulse_count": 199,
-  "last_updated_utc": "2026-12-05T09:06:35Z",
-  "last_updated_local": "2026-12-05",
+  "pulse_count": 200,
+  "last_updated_utc": "2026-12-06T08:53:00Z",
+  "last_updated_local": "2026-12-06",
   "posts_total": 90,
-  "day_of_year": 339,
-  "daily_quote": "今日可读，明日可改，后日可忘——亦无妨。",
+  "day_of_year": 340,
+  "daily_quote": "在信息流里种一棵慢树，需要每天浇一点耐心。",
   "spotlight": {
-    "title": "写给一年后的自己：不追求酷，追求可持续",
-    "path": "/posts/生活/letter-to-future-self"
+    "title": "不带手机的晨走：二十分钟重置注意力",
+    "path": "/posts/生活/morning-walk-without-phone"
   }
 }
