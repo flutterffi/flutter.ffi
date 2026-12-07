@@ -1,12 +1,12 @@
 {
-  "pulse_count": 200,
-  "last_updated_utc": "2026-12-06T08:53:00Z",
-  "last_updated_local": "2026-12-06",
+  "pulse_count": 201,
+  "last_updated_utc": "2026-12-07T09:51:19Z",
+  "last_updated_local": "2026-12-07",
   "posts_total": 90,
-  "day_of_year": 340,
-  "daily_quote": "在信息流里种一棵慢树，需要每天浇一点耐心。",
+  "day_of_year": 341,
+  "daily_quote": "阅读不是填满时间，而是给思考留出缝隙。",
   "spotlight": {
-    "title": "不带手机的晨走：二十分钟重置注意力",
-    "path": "/posts/生活/morning-walk-without-phone"
+    "title": "当「AI 写代码」成为热搜：我们到底在兴奋什么",
+    "path": "/posts/阅读/ai-coding-agent-hype-2026"
   }
 }
