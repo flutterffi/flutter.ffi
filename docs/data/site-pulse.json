@@ -1,12 +1,12 @@
 {
-  "pulse_count": 203,
-  "last_updated_utc": "2026-12-09T12:47:31Z",
-  "last_updated_local": "2026-12-09",
+  "pulse_count": 204,
+  "last_updated_utc": "2026-12-10T15:23:22Z",
+  "last_updated_local": "2026-12-10",
   "posts_total": 90,
-  "day_of_year": 343,
-  "daily_quote": "一本读了一半的书，像一封未寄出的信。",
+  "day_of_year": 344,
+  "daily_quote": "代码与散文一样：删掉的字，往往最值钱。",
   "spotlight": {
-    "title": "书评：读《1984》与《美丽新世界》——两种地狱，哪一种更近",
-    "path": "/posts/阅读/book-review-1984-and-brave-new-world"
+    "title": "书评：《小王子》——写给成年人的童话与「驯养」的伦理",
+    "path": "/posts/阅读/book-review-little-prince"
   }
 }
