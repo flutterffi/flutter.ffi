@@ -1,12 +1,12 @@
 {
-  "pulse_count": 204,
-  "last_updated_utc": "2026-12-10T15:23:22Z",
-  "last_updated_local": "2026-12-10",
+  "pulse_count": 205,
+  "last_updated_utc": "2026-12-11T16:25:14Z",
+  "last_updated_local": "2026-12-11",
   "posts_total": 90,
-  "day_of_year": 344,
-  "daily_quote": "代码与散文一样：删掉的字，往往最值钱。",
+  "day_of_year": 345,
+  "daily_quote": "雨声是最好的白噪音，适合把章节读完。",
   "spotlight": {
-    "title": "书评：《小王子》——写给成年人的童话与「驯养」的伦理",
-    "path": "/posts/阅读/book-review-little-prince"
+    "title": "书评：《沉思录》——皇帝在营帐里写给自己的运维手册",
+    "path": "/posts/阅读/book-review-meditations-stoic"
   }
 }
