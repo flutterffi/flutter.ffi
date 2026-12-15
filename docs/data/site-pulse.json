@@ -1,12 +1,12 @@
 {
-  "pulse_count": 208,
-  "last_updated_utc": "2026-12-14T15:39:57Z",
-  "last_updated_local": "2026-12-14",
+  "pulse_count": 209,
+  "last_updated_utc": "2026-12-15T20:20:04Z",
+  "last_updated_local": "2026-12-15",
   "posts_total": 90,
-  "day_of_year": 348,
-  "daily_quote": "翻译是重读，重读是第二次初见。",
+  "day_of_year": 349,
+  "daily_quote": "瓦尔登湖不在麻省，在关机后的十分钟里。",
   "spotlight": {
-    "title": "晚饭时朋友讲的一对情侣",
-    "path": "/posts/阅读/couple-at-supper"
+    "title": "国产开源大模型上热搜之后：热闹之外的冷思考",
+    "path": "/posts/阅读/deepseek-open-source-discussion"
   }
 }
