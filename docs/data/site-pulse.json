@@ -1,12 +1,12 @@
 {
-  "pulse_count": 210,
-  "last_updated_utc": "2026-12-16T12:25:38Z",
-  "last_updated_local": "2026-12-16",
+  "pulse_count": 211,
+  "last_updated_utc": "2026-12-17T07:18:56Z",
+  "last_updated_local": "2026-12-17",
   "posts_total": 90,
-  "day_of_year": 350,
-  "daily_quote": "好的书评不是判决，而是邀请读者再打开一次书。",
+  "day_of_year": 351,
+  "daily_quote": "技术深度来自追问「为什么」，不是堆砌名词。",
   "spotlight": {
-    "title": "「慢就业」上热搜：不是懒，是选项变贵了",
-    "path": "/posts/阅读/gen-z-employment-discourse-2026"
+    "title": "读《沉思录》札记：斯多葛与工程师的日常",
+    "path": "/posts/阅读/notes-on-meditations"
   }
 }
