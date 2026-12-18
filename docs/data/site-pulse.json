@@ -1,12 +1,12 @@
 {
-  "pulse_count": 211,
-  "last_updated_utc": "2026-12-17T07:18:56Z",
-  "last_updated_local": "2026-12-17",
+  "pulse_count": 212,
+  "last_updated_utc": "2026-12-18T06:37:07Z",
+  "last_updated_local": "2026-12-18",
   "posts_total": 90,
-  "day_of_year": 351,
-  "daily_quote": "技术深度来自追问「为什么」，不是堆砌名词。",
+  "day_of_year": 352,
+  "daily_quote": "收藏夹里的文章，像冬天的干花。",
   "spotlight": {
-    "title": "读《沉思录》札记：斯多葛与工程师的日常",
-    "path": "/posts/阅读/notes-on-meditations"
+    "title": "算法与骑手热搜：技术中立是个方便的神话",
+    "path": "/posts/阅读/platform-algorithm-labor-debate"
   }
 }
