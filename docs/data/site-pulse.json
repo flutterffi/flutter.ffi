@@ -1,12 +1,12 @@
 {
-  "pulse_count": 212,
-  "last_updated_utc": "2026-12-18T06:37:07Z",
-  "last_updated_local": "2026-12-18",
+  "pulse_count": 213,
+  "last_updated_utc": "2026-12-19T06:13:28Z",
+  "last_updated_local": "2026-12-19",
   "posts_total": 90,
-  "day_of_year": 352,
-  "daily_quote": "收藏夹里的文章，像冬天的干花。",
+  "day_of_year": 353,
+  "daily_quote": "清晨的咖啡与傍晚的 commit，都是给自己的仪式。",
   "spotlight": {
-    "title": "算法与骑手热搜：技术中立是个方便的神话",
-    "path": "/posts/阅读/platform-algorithm-labor-debate"
+    "title": "诗歌与调试：隐喻如何帮助理解复杂系统",
+    "path": "/posts/阅读/poetry-and-debugging"
   }
 }
