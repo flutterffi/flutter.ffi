@@ -1,12 +1,12 @@
 {
-  "pulse_count": 213,
-  "last_updated_utc": "2026-12-19T06:13:28Z",
-  "last_updated_local": "2026-12-19",
+  "pulse_count": 214,
+  "last_updated_utc": "2026-12-20T06:22:00Z",
+  "last_updated_local": "2026-12-20",
   "posts_total": 90,
-  "day_of_year": 353,
-  "daily_quote": "清晨的咖啡与傍晚的 commit，都是给自己的仪式。",
+  "day_of_year": 354,
+  "daily_quote": "星空不需要点赞，海浪也不做 KPI。",
   "spotlight": {
-    "title": "诗歌与调试：隐喻如何帮助理解复杂系统",
-    "path": "/posts/阅读/poetry-and-debugging"
+    "title": "阅读·书评与经典荐书索引",
+    "path": "/posts/阅读/reading-books-index"
   }
 }
