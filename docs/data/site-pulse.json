@@ -1,12 +1,12 @@
 {
-  "pulse_count": 214,
-  "last_updated_utc": "2026-12-20T06:22:00Z",
-  "last_updated_local": "2026-12-20",
+  "pulse_count": 215,
+  "last_updated_utc": "2026-12-21T07:16:47Z",
+  "last_updated_local": "2026-12-21",
   "posts_total": 90,
-  "day_of_year": 354,
-  "daily_quote": "星空不需要点赞，海浪也不做 KPI。",
+  "day_of_year": 355,
+  "daily_quote": "把今天写成一行日志，明天就更容易继续。",
   "spotlight": {
-    "title": "阅读·书评与经典荐书索引",
-    "path": "/posts/阅读/reading-books-index"
+    "title": "数字时代的慢阅读：为何我们读不完一本书",
+    "path": "/posts/阅读/reading-slowly-in-digital-age"
   }
 }
