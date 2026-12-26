@@ -1,12 +1,12 @@
 {
-  "pulse_count": 219,
-  "last_updated_utc": "2026-12-25T07:40:34Z",
-  "last_updated_local": "2026-12-25",
+  "pulse_count": 220,
+  "last_updated_utc": "2026-12-26T07:17:25Z",
+  "last_updated_local": "2026-12-26",
   "posts_total": 90,
-  "day_of_year": 359,
-  "daily_quote": "生活不在远方，在洗碗时想起的一句诗。",
+  "day_of_year": 360,
+  "daily_quote": "博客是时间的栈，push 的是片段，不是结论。",
   "spotlight": {
-    "title": "每周一章《瓦尔登湖》：简朴作为一种练习",
-    "path": "/posts/阅读/walden-one-chapter-a-week"
+    "title": "主流 AI 编程工具教程索引",
+    "path": "/posts/技术/ai-coding-tools-index"
   }
 }
