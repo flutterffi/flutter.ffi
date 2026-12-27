@@ -1,12 +1,12 @@
 {
-  "pulse_count": 220,
-  "last_updated_utc": "2026-12-26T07:17:25Z",
-  "last_updated_local": "2026-12-26",
+  "pulse_count": 221,
+  "last_updated_utc": "2026-12-27T07:17:10Z",
+  "last_updated_local": "2026-12-27",
   "posts_total": 90,
-  "day_of_year": 360,
-  "daily_quote": "博客是时间的栈，push 的是片段，不是结论。",
+  "day_of_year": 361,
+  "daily_quote": "观察一片叶子，比刷完时间线更接近真实。",
   "spotlight": {
-    "title": "主流 AI 编程工具教程索引",
-    "path": "/posts/技术/ai-coding-tools-index"
+    "title": "Claude Code 使用教程：终端 Agent 安装与工程化实践",
+    "path": "/posts/技术/claude-code-tutorial"
   }
 }
