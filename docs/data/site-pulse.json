@@ -1,12 +1,12 @@
 {
-  "pulse_count": 221,
-  "last_updated_utc": "2026-12-27T07:17:10Z",
-  "last_updated_local": "2026-12-27",
+  "pulse_count": 222,
+  "last_updated_utc": "2026-12-28T08:08:21Z",
+  "last_updated_local": "2026-12-28",
   "posts_total": 90,
-  "day_of_year": 361,
-  "daily_quote": "观察一片叶子，比刷完时间线更接近真实。",
+  "day_of_year": 362,
+  "daily_quote": "调试人生：先复现，再缩小范围，最后才改。",
   "spotlight": {
-    "title": "Claude Code 使用教程：终端 Agent 安装与工程化实践",
-    "path": "/posts/技术/claude-code-tutorial"
+    "title": "Cline 使用教程：VS Code 开源 Agent 与 API 配置",
+    "path": "/posts/技术/cline-vscode-agent-tutorial"
   }
 }

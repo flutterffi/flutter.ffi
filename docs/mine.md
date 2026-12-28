@@ -30,14 +30,14 @@ title: 我的
 <!-- site-pulse:auto:start -->
 ## 站点脉动（每日自动维护）
 
-- **最近更新（UTC）**：2026-12-27T07:17:10Z
-- **本地日期**：2026-12-27
+- **最近更新（UTC）**：2026-12-28T08:08:21Z
+- **本地日期**：2026-12-28
 - **文章总数**：90 篇
-- **维护次数**：第 221 次自动脉动
+- **维护次数**：第 222 次自动脉动
 
-> 观察一片叶子，比刷完时间线更接近真实。
+> 调试人生：先复现，再缩小范围，最后才改。
 
-**今日随机推荐**：[Claude Code 使用教程：终端 Agent 安装与工程化实践](/posts/技术/claude-code-tutorial)  
+**今日随机推荐**：[Cline 使用教程：VS Code 开源 Agent 与 API 配置](/posts/技术/cline-vscode-agent-tutorial)  
 
 更完整的日志见 [每日脉动记录](/activity/latest)。
 <!-- site-pulse:auto:end -->
