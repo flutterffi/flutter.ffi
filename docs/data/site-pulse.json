@@ -1,12 +1,12 @@
 {
-  "pulse_count": 223,
-  "last_updated_utc": "2026-12-29T08:21:10Z",
-  "last_updated_local": "2026-12-29",
+  "pulse_count": 224,
+  "last_updated_utc": "2026-12-30T07:55:11Z",
+  "last_updated_local": "2026-12-30",
   "posts_total": 90,
-  "day_of_year": 363,
-  "daily_quote": "好的工具让人忘记工具，好的文字让人忘记屏幕。",
+  "day_of_year": 364,
+  "daily_quote": "周末适合读纸书，周一适合写注释。",
   "spotlight": {
-    "title": "跨平台移动开发 2025：Flutter、KMP 与原生三角",
-    "path": "/posts/技术/cross-platform-mobile-2025"
+    "title": "Cursor 使用教程：从安装到 Agent 与 Composer 实战",
+    "path": "/posts/技术/cursor-ai-coding-tutorial"
   }
 }
