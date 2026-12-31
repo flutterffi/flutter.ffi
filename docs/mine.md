@@ -30,14 +30,14 @@ title: 我的
 <!-- site-pulse:auto:start -->
 ## 站点脉动（每日自动维护）
 
-- **最近更新（UTC）**：2026-12-30T07:55:11Z
-- **本地日期**：2026-12-30
+- **最近更新（UTC）**：2026-12-31T07:57:50Z
+- **本地日期**：2026-12-31
 - **文章总数**：90 篇
-- **维护次数**：第 224 次自动脉动
+- **维护次数**：第 225 次自动脉动
 
-> 周末适合读纸书，周一适合写注释。
+> 自然从不说教，它只展示循环与季节。
 
-**今日随机推荐**：[Cursor 使用教程：从安装到 Agent 与 Composer 实战](/posts/技术/cursor-ai-coding-tutorial)  
+**今日随机推荐**：[Dart 空安全迁移：Sound null safety 语义深潜](/posts/技术/dart-null-safety-migration)  
 
 更完整的日志见 [每日脉动记录](/activity/latest)。
 <!-- site-pulse:auto:end -->
