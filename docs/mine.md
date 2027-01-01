@@ -30,14 +30,14 @@ title: 我的
 <!-- site-pulse:auto:start -->
 ## 站点脉动（每日自动维护）
 
-- **最近更新（UTC）**：2026-12-31T07:57:50Z
-- **本地日期**：2026-12-31
+- **最近更新（UTC）**：2027-01-01T08:22:18Z
+- **本地日期**：2027-01-01
 - **文章总数**：90 篇
-- **维护次数**：第 225 次自动脉动
+- **维护次数**：第 226 次自动脉动
 
-> 自然从不说教，它只展示循环与季节。
+> 慢下来的时候，树影会移动，句子也会变长。
 
-**今日随机推荐**：[Dart 空安全迁移：Sound null safety 语义深潜](/posts/技术/dart-null-safety-migration)  
+**今日随机推荐**：[Claude Code 使用教程：终端 Agent 安装与工程化实践](/posts/技术/claude-code-tutorial)  
 
 更完整的日志见 [每日脉动记录](/activity/latest)。
 <!-- site-pulse:auto:end -->
