@@ -1,12 +1,12 @@
 {
-  "pulse_count": 226,
-  "last_updated_utc": "2027-01-01T08:22:18Z",
-  "last_updated_local": "2027-01-01",
+  "pulse_count": 227,
+  "last_updated_utc": "2027-01-02T07:45:21Z",
+  "last_updated_local": "2027-01-02",
   "posts_total": 90,
-  "day_of_year": 1,
-  "daily_quote": "慢下来的时候，树影会移动，句子也会变长。",
+  "day_of_year": 2,
+  "daily_quote": "一本读了一半的书，像一封未寄出的信。",
   "spotlight": {
-    "title": "Claude Code 使用教程：终端 Agent 安装与工程化实践",
-    "path": "/posts/技术/claude-code-tutorial"
+    "title": "Cline 使用教程：VS Code 开源 Agent 与 API 配置",
+    "path": "/posts/技术/cline-vscode-agent-tutorial"
   }
 }
